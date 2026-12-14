@@ -12,7 +12,7 @@ const {
   NODE_ENV = 'development',
 } = process.env;
 
-if (!DB_NAME || !DB_PASSWORD) {
+if (!DB_NAME || DB_PASSWORD === undefined) {
   throw new Error('DB_NAME and DB_PASSWORD must be set in .env');
 }
 
